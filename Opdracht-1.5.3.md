@@ -35,3 +35,23 @@ https://github.com/Akikosophia/look-and-feel-living-styleguide/blob/e3bbc4696f48
 ***
 ## Christopher
 
+### Gebruik van Custom Properties
+
+Ik heb in Christophers CSS gezien dat hij customs properties gebruikt, hierdoor is het dus makkelijker om bijvoorbeeld specifieke kleuren die je vaak gebruikt te vernoemen naar iets korts zodat je het niet helemaal hoeft uit te typen. Dit is vooral handig als je een huisstijl wilt overnemen. Ik zal dit zeker ook nog toepassen in mijn eigen code!
+
+Voorbeeld:
+
+```:root{
+    --black1: #111111;
+    --pink: #D0499A;
+    --pink2: #d049;
+    --orange: #F47B20;
+    --blue: #4068B2;
+    --grey: rgb(255, 255, 255);
+    --beige: rgba(245, 245, 220, 0.926);
+    --darkpink: rgba(48, 4, 24, 0.884);
+```
+
+### bronnen:
+
+Github: https://github.com/christoph3r3w/your-tribe-squad-page/blob/d4628e09336903b887564b34e8f7804391b7081c/styles/styles.css#L6-L22
