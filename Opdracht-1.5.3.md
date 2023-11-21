@@ -9,7 +9,7 @@ Beschrijf hierna iets dat je bij anderen niet gezien hebt, maar wat jij wel doet
 Ik heb bij deze opdracht de volgende 3 mede-studenten gekozen:
 1. [Akiko](https://github.com/lemuelmgsn/we-love-web-notes/wiki/Opdracht-1.5.3#akiko)
 2. [Christopher](https://github.com/lemuelmgsn/we-love-web-notes/wiki/Opdracht-1.5.3#christopher)
-3. ...
+3. [Gita](https://github.com/lemuelmgsn/we-love-web-notes/wiki/Opdracht-1.5.3#gita)
 
 ***
 ## Akiko
@@ -75,7 +75,7 @@ Voorbeeld: https://github.com/gitazeinstra/the-client-website/blob/6dc18215419ce
 
 Wat ik bij andere niet zo veel heb gezien en wat ik wel doe is het gebruiken van ```<!---------voorbeeld------------>``` om aan te geven welke deel van de code er staat voor een beter overzicht. 
 
-Bronnen:
+ ### bronnen:
 
 Voorbeeld: https://github.com/lemuelmgsn/we-love-web-notes/blob/5c22fea3afb02e3850d40e52e55bdbf0e2daf2fa/index.html#L11-L29
 
