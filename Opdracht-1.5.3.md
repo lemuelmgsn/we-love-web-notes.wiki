@@ -37,7 +37,7 @@ https://github.com/Akikosophia/look-and-feel-living-styleguide/blob/e3bbc4696f48
 
 ### Gebruik van Custom Properties
 
-Ik heb in Christophers CSS gezien dat hij customs properties gebruikt, hierdoor is het dus makkelijker om bijvoorbeeld specifieke kleuren die je vaak gebruikt te vernoemen naar iets korts zodat je het niet helemaal hoeft uit te typen. Dit is vooral handig als je een huisstijl wilt overnemen. Ik zal dit zeker ook nog toepassen in mijn eigen code!
+Ik heb in Christophers CSS gezien dat hij customs properties gebruikt, hierdoor is het dus makkelijker om bijvoorbeeld specifieke kleuren die je vaak gebruikt te vernoemen naar iets korts zodat je het niet helemaal hoeft uit te typen. Dit is vooral handig als je een huisstijl wilt overnemen. Ik wil dit zeker ook nog doen in mijn eigen code!
 
 Voorbeeld:
 
