@@ -55,3 +55,5 @@ Voorbeeld:
 ### bronnen:
 
 Github: https://github.com/christoph3r3w/your-tribe-squad-page/blob/d4628e09336903b887564b34e8f7804391b7081c/styles/styles.css#L6-L22
+
+***
