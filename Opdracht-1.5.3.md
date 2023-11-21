@@ -7,7 +7,7 @@ Zoek per student iets dat je nog niet weet of kent, in code of documentatie. De 
 Beschrijf hierna iets dat je bij anderen niet gezien hebt, maar wat jij wel doet in jouw eigen werk.
 
 Ik heb bij deze opdracht de volgende 3 mede-studenten gekozen:
-1. Akiko
+1. [Akiko](https://github.com/lemuelmgsn/we-love-web-notes/wiki/Opdracht-1.5.3#akiko)
 2. Christopher
 3. ...
 
