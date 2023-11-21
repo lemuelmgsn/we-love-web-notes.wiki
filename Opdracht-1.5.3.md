@@ -64,9 +64,17 @@ Github: https://github.com/christoph3r3w/your-tribe-squad-page/blob/d4628e093369
 
 Wat ik bij Gita heb gezien is dat zij gebruik maakt van nth-of-type, dit is makkelijker dan bijvoorbeeld divs steeds andere class names te geven zoals div-1 , div-2 , div-3. Ik wist zelf niet echt hoe dit werkte maar nu begrijp ik het en zal ik het ook weer toepassen in mijn eigen code!
 
-Bronnen: 
+### bronnen: 
 
 Voorbeeld: https://github.com/gitazeinstra/the-client-website/blob/6dc18215419ce7b0f8ec8c5f91b666d0b6910cff/styles/styles.css#L250-L254 
+
+### Border color
+
+Een ander ding wat ik van Gita heb geleerd is dat zij om haar sections of divs een rode border kleur geeft van 1 px. Hierdoor kan je heel duidelijk zien hoe groot je section of div is en maakt het ook veel makkelijker om mee te werken.
+
+### bronnen: 
+
+Voorbeeld: https://github.com/gitazeinstra/look-and-feel-living-styleguide/blob/9bf8d8278ec2febd984ff7caf331e5de1ae9c8a3/style.css#L185-L189
 
 ***
 ## Mezelf
