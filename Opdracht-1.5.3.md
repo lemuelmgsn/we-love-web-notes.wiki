@@ -8,7 +8,7 @@ Beschrijf hierna iets dat je bij anderen niet gezien hebt, maar wat jij wel doet
 
 Ik heb bij deze opdracht de volgende 3 mede-studenten gekozen:
 1. [Akiko](https://github.com/lemuelmgsn/we-love-web-notes/wiki/Opdracht-1.5.3#akiko)
-2. Christopher
+2. [Christopher](https://github.com/lemuelmgsn/we-love-web-notes/wiki/Opdracht-1.5.3#christopher)
 3. ...
 
 ***
