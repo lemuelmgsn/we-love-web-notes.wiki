@@ -57,3 +57,15 @@ Voorbeeld:
 Github: https://github.com/christoph3r3w/your-tribe-squad-page/blob/d4628e09336903b887564b34e8f7804391b7081c/styles/styles.css#L6-L22
 
 ***
+
+***
+## Mezelf
+
+### Beschrijf hierna iets dat je bij anderen niet gezien hebt, maar wat jij wel doet in jouw eigen werk.
+
+Wat ik bij andere niet zo veel heb gezien en wat ik wel doe is het gebruiken van ```<!---------voorbeeld------------>``` om aan te geven welke deel van de code er staat voor een beter overzicht. 
+
+Bronnen:
+
+Voorbeeld: https://github.com/lemuelmgsn/we-love-web-notes/blob/5c22fea3afb02e3850d40e52e55bdbf0e2daf2fa/index.html#L11-L29
+
