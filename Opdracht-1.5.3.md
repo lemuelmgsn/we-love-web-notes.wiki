@@ -58,6 +58,16 @@ Github: https://github.com/christoph3r3w/your-tribe-squad-page/blob/d4628e093369
 
 ***
 
+## Gita
+
+### Het gebruiken van nth-of-type
+
+Wat ik bij Gita heb gezien is dat zij gebruik maakt van nth-of-type, dit is makkelijker dan bijvoorbeeld divs steeds andere class names te geven zoals div-1 , div-2 , div-3. Ik wist zelf niet echt hoe dit werkte maar nu begrijp ik het en zal ik het ook weer toepassen in mijn eigen code!
+
+Bronnen: 
+
+Voorbeeld: https://github.com/gitazeinstra/the-client-website/blob/6dc18215419ce7b0f8ec8c5f91b666d0b6910cff/styles/styles.css#L250-L254 
+
 ***
 ## Mezelf
 
